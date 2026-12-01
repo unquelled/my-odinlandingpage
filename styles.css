@@ -1,0 +1,248 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Roboto, sans-serif;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.top {
+    background-color: #1F2937;
+}
+.logo {
+    font-size: 24px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+a {
+    font-size: 18px;
+    color: #E5E7E8;
+    text-decoration: none;
+}
+ul {
+    list-style-type: none;
+    gap: 24px;
+    display: flex;
+}
+.header{
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+.hero {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 100px 0 130px;
+}
+.intro {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.main-text {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+    line-height: 1.1
+}
+.subtext {
+    font-size: 18px;
+    color: #E5E7E8;
+}
+button {
+    background-color: #3882f6;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.placeholder {
+    background-color: grey;
+    flex: 1;
+    min-height: 230px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #F9FAF8;
+}
+.random {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+    margin-bottom: 45px;
+}
+.info {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 45px;
+}
+.empty {
+    width: 165px;
+    height: 165px;
+    border: 4px solid #3882F6;
+    border-radius: 15px;
+}
+.quote {
+    background-color: #E5E7E8;
+    padding: 120px 20px 100px;
+}
+blockquote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+
+}
+figure {
+    max-width: 750px;
+    margin: 0 auto;
+}
+figcaption {
+    text-align: right;
+    font-size: 24px;
+    font-weight: 700;
+    color: #1F2937;
+    margin-top: 8px;
+}
+.action {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: #3882F6;
+    border-radius: 8px;
+    padding: 50px 80px;
+}
+.call {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+}
+#btn {
+    border: 2px solid white;
+    color: white;
+    border-radius: 8px;
+    padding: 8px 30px;
+    font-size: 16px;
+    font-weight: 700;
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+.footer {
+    background-color: #1F2937;
+    padding: 35px 20px;
+    margin-top: auto;
+}
+.foot {
+    color: #E5E7E8;
+    text-align: center;
+    font-size: 18px;
+}
+.btn {
+    border-radius: 8px;
+    border: none;
+    color: white;
+    padding: 8px 30px;
+}
+.information {
+    padding: 45px 20px 120px;
+}
+.card {
+    width: 165px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+.card p {
+    text-align: center;
+    color: #4b5563;
+    font-size: 18px;
+}
+.action-section {
+    padding: 100px 20px;
+
+}
+.call h2 {
+    color:#F9FAF8;
+    font-size: 24px;
+}
+.call p {
+    color: #E5E7E8;
+    font-size: 18px;
+}
+.top {
+    padding-inline: 20px;
+}
+
+.intro,
+.placeholder {
+    min-width: 0;
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 60px 0;
+    }
+
+    .intro {
+        width: 100%;
+    }
+
+    .placeholder {
+        width: 100%;
+        flex: auto;
+    }
+
+    .main-text {
+        font-size: 36px;
+    }
+
+    .quote {
+        padding: 60px 20px;
+    }
+
+    blockquote {
+        font-size: 26px;
+    }
+
+    .action {
+        padding: 40px 25px;
+    }
+
+    .call {
+        flex-direction: column;
+        text-align: center;
+    }
+}
